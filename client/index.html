@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon"  href="./src/assets/vr.png">
+    <title>MindAR + A-Frame</title>
+
+    <!-- A-Frame core -->
+    <script src="https://unpkg.com/aframe@1.4.2/dist/aframe.min.js"></script>
+
+    <!-- MindAR A-Frame integration -->
+    <link href="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image.prod.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <!-- React app will mount here -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

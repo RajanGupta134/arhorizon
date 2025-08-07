@@ -1,0 +1,49 @@
+# Ignore node_modules in both server and client
+/server/node_modules/
+/client/node_modules/
+
+# Ignore build output folders
+/server/dist/
+/client/build/
+
+# Ignore environment files (backend and frontend)
+.env
+/server/.env
+/client/.env
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE and editor folders/files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Testing coverage directory
+/coverage/
+
+# Optional cache and temp files
+.cache/
+
+# Ignore frontend public build assets (if applicable)
+/client/public/build/
+
+# Ignore backend deployment or build artifacts (if applicable)
+/server/build/
+/server/dist/
+
+# Ignore misc unnecessary files
+*.pem
+*.key
+*.p12
